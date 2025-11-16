@@ -1,0 +1,479 @@
+/* components/AuthForms.css */
+
+/* CSS Variables - Add only for auth forms */
+.auth-page-background {
+  --red: #d6304c;
+  --black: #1a1a1d;
+  --white: #fffafe;
+  --marsala: #da746f;
+  --light-gray: #f8f9fa;
+  --dark-gray: #2d3748;
+  --medium-gray: #4a5568;
+  --border-gray: #e2e8f0;
+}
+
+/* Reset and base styles only for auth forms */
+.auth-page-background * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.auth-page-background {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Auth Container */
+.auth-page-background .auth-container {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 600px;
+  background: var(--white);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  animation: auth-fadeInUp 0.8s ease-out;
+}
+
+@keyframes auth-fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Welcome Section */
+.auth-page-background .welcome-section {
+  flex: 1;
+  background: linear-gradient(135deg, var(--black) 0%, #2d1b1b 100%);
+  color: var(--white);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-page-background .background-animation {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.auth-page-background .floating-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--red) 0%, var(--marsala) 100%);
+  opacity: 0.1;
+  animation: auth-float 8s ease-in-out infinite;
+}
+
+.auth-page-background .circle-1 {
+  width: 150px;
+  height: 150px;
+  top: -30px;
+  right: -30px;
+  animation-delay: 0s;
+}
+
+.auth-page-background .circle-2 {
+  width: 100px;
+  height: 100px;
+  bottom: 50px;
+  left: -20px;
+  animation-delay: 4s;
+}
+
+@keyframes auth-float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(180deg);
+  }
+}
+
+/* Logo */
+.auth-page-background .logo-container {
+  margin-bottom: 40px;
+  animation: auth-slideInLeft 0.8s ease-out;
+}
+
+.auth-page-background .logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.auth-page-background .logo-emoji {
+  font-size: 40px;
+  background: linear-gradient(135deg, var(--red) 0%, var(--marsala) 100%);
+  border-radius: 12px;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 32px rgba(214, 48, 76, 0.3);
+}
+
+.auth-page-background .logo-text h1 {
+  font-size: 28px;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--white) 0%, var(--marsala) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.auth-page-background .logo-text span {
+  font-size: 13px;
+  color: rgba(255, 250, 254, 0.7);
+}
+
+/* Welcome Text */
+.auth-page-background .welcome-text {
+  margin-bottom: 40px;
+}
+
+.auth-page-background .welcome-text h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.auth-page-background .welcome-text p {
+  font-size: 16px;
+  color: rgba(255, 250, 254, 0.8);
+}
+
+/* Features */
+.auth-page-background .features-list {
+  animation: auth-slideInLeft 0.8s ease-out 0.4s both;
+}
+
+.auth-page-background .feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+/* Form Section */
+.auth-page-background .form-section {
+  flex: 0 0 450px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--white);
+}
+
+.auth-page-background .form-container {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.auth-page-background .form-header {
+  margin-bottom: 30px;
+}
+
+.auth-page-background .form-title {
+  font-size: 28px;
+  color: var(--black);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.auth-page-background .form-subtitle {
+  color: var(--medium-gray);
+  font-size: 14px;
+}
+
+/* Form Elements */
+.auth-page-background .auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.auth-page-background .form-group {
+  margin-bottom: 0;
+}
+
+.auth-page-background .input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.auth-page-background .form-input {
+  width: 100%;
+  padding: 15px 15px 15px 45px;
+  border: 2px solid var(--border-gray);
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background: var(--white);
+  color: var(--dark-gray);
+  font-family: inherit;
+}
+
+.auth-page-background .form-input:focus {
+  border-color: var(--red);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(214, 48, 76, 0.1);
+}
+
+.auth-page-background .input-icon {
+  position: absolute;
+  left: 15px;
+  font-size: 16px;
+  z-index: 2;
+}
+
+.auth-page-background .password-toggle {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.auth-page-background .password-toggle:hover {
+  background: rgba(214, 48, 76, 0.1);
+}
+
+/* Buttons */
+.auth-page-background .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-page-background .btn-primary {
+  background: linear-gradient(135deg, var(--red) 0%, var(--marsala) 100%);
+  color: var(--white);
+}
+
+.auth-page-background .btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(214, 48, 76, 0.3);
+}
+
+.auth-page-background .btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.auth-page-background .btn-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: auth-spin 1s linear infinite;
+}
+
+@keyframes auth-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Form Options */
+.auth-page-background .form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.auth-page-background .checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--medium-gray);
+}
+
+.auth-page-background .checkbox-container input {
+  display: none;
+}
+
+.auth-page-background .checkmark {
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--border-gray);
+  border-radius: 4px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.auth-page-background .checkbox-container input:checked + .checkmark {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.auth-page-background .checkbox-container input:checked + .checkmark::after {
+  content: '✓';
+  position: absolute;
+  color: white;
+  font-size: 10px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.auth-page-background .forgot-link {
+  color: var(--red);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.auth-page-background .forgot-link:hover {
+  color: var(--marsala);
+}
+
+/* Form Footer */
+.auth-page-background .form-footer {
+  text-align: center;
+  margin-top: 25px;
+  color: var(--medium-gray);
+  font-size: 13px;
+}
+
+.auth-page-background .link-btn {
+  background: none;
+  border: none;
+  color: var(--red);
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.auth-page-background .link-btn:hover {
+  color: var(--marsala);
+}
+
+/* Error Message Styles */
+.auth-page-background .error-message {
+  background: rgba(214, 48, 76, 0.1);
+  border: 1px solid var(--red);
+  color: var(--red);
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* --------------------------------------------------------- */
+/* RESPONSIVE FIX – HIDE LEFT PANEL ON SMALL SCREENS          */
+/* --------------------------------------------------------- */
+
+@media (max-width: 768px) {
+  .auth-page-background {
+    padding: 20px;
+    align-items: center;
+  }
+
+  /* Hide the left black section entirely */
+  .auth-page-background .welcome-section {
+    display: none;
+  }
+
+  /* Make form section take full container */
+  .auth-page-background .auth-container {
+    width: 100%;
+    max-width: 450px; /* Same width as the form section was originally */
+    min-height: auto;
+  }
+
+  .auth-page-background .form-section {
+    flex: 1;
+    width: 100%;
+    padding: 40px; /* Keep the same padding */
+  }
+
+  /* Keep all form styles exactly the same */
+  .auth-page-background .form-container {
+    max-width: 320px; /* Keep the same max-width */
+    margin: 0 auto; /* Keep centered */
+  }
+}
+
+/* Even smaller screens */
+@media (max-width: 480px) {
+  .auth-page-background {
+    padding: 15px;
+  }
+
+  .auth-page-background .auth-container {
+    border-radius: 15px;
+  }
+
+  .auth-page-background .form-section {
+    padding: 30px; /* Slightly reduce padding on very small screens */
+  }
+
+  /* Keep all other form styles exactly the same */
+  .auth-page-background .form-container {
+    max-width: 320px; /* Maintain same form width */
+  }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+  .auth-page-background {
+    padding: 10px;
+  }
+
+  .auth-page-background .form-section {
+    padding: 25px;
+  }
+
+  /* Form container remains exactly the same */
+  .auth-page-background .form-container {
+    max-width: 320px;
+  }
+}

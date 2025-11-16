@@ -1,0 +1,300 @@
+/* Modal Backdrop */
+.daily-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 26, 29, 0.4);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+/* Modal Card */
+.daily-modal-card {
+  background: #fffafe;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(26, 26, 29, 0.15);
+  border: 1px solid rgba(214, 48, 76, 0.15);
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  color: #1a1a1d;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.daily-modal-card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid rgba(214, 48, 76, 0.1);
+  background: #fffafe;
+}
+
+.daily-modal-card header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1a1a1d;
+}
+
+.daily-modal-card header button {
+  background: transparent;
+  border: 1px solid rgba(214, 48, 76, 0.2);
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  font-size: 1rem;
+  color: #d6304c;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.daily-modal-card header button:hover {
+  background: rgba(214, 48, 76, 0.05);
+  border-color: #d6304c;
+}
+
+/* Chart Section */
+.chart-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 2rem;
+  gap: 1.5rem;
+  background: #fffafe;
+}
+
+.chart-section .recharts-wrapper {
+  flex: 1 1 220px;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1 1 150px;
+}
+
+.stats p {
+  margin: 0;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #fffafe;
+  padding: 0.75rem 1.25rem;
+  border-radius: 10px;
+  border: 1px solid rgba(214, 48, 76, 0.15);
+  color: #1a1a1d;
+}
+
+.stats b {
+  font-size: 1.1rem;
+  color: #d6304c;
+  font-weight: 600;
+}
+
+/* Habit List */
+.habit-list {
+  padding: 2rem;
+  background: rgba(214, 48, 76, 0.02);
+}
+
+.habit-list h3 {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1d;
+}
+
+.habit-list p {
+  color: #da746f;
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+/* Habit Item */
+.habit-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  background: #fffafe;
+  border-radius: 10px;
+  border: 1px solid rgba(214, 48, 76, 0.12);
+  transition: all 0.2s ease;
+}
+
+.habit-item:hover {
+  border-color: rgba(214, 48, 76, 0.3);
+  box-shadow: 0 2px 8px rgba(214, 48, 76, 0.08);
+  transform: translateY(-1px);
+}
+
+.habit-item:last-child {
+  margin-bottom: 0;
+}
+
+.habit-item span:first-child {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #1a1a1d;
+}
+
+/* Status Badges */
+.status {
+  padding: 0.4rem 0.9rem;
+  border-radius: 16px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status.done {
+  background: rgba(76, 175, 80, 0.1);
+  color: #2e7d32;
+  border: 1px solid rgba(76, 175, 80, 0.3);
+}
+
+.status.partial {
+  background: rgba(218, 116, 111, 0.1);
+  color: #d6304c;
+  border: 1px solid rgba(218, 116, 111, 0.3);
+}
+
+.status.skipped {
+  background: rgba(214, 48, 76, 0.08);
+  color: #d6304c;
+  border: 1px solid rgba(214, 48, 76, 0.2);
+}
+
+/* Reward Banner */
+.reward-banner {
+  background: linear-gradient(135deg, rgba(214, 48, 76, 0.08) 0%, rgba(218, 116, 111, 0.08) 100%);
+  padding: 1.5rem 2rem;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 0 0 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  border-top: 1px solid rgba(214, 48, 76, 0.15);
+  color: #d6304c;
+}
+
+.level-up {
+  font-size: 0.9rem;
+  background: rgba(214, 48, 76, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  display: inline-block;
+  margin: 0 auto;
+  color: #d6304c;
+  border: 1px solid rgba(214, 48, 76, 0.2);
+}
+
+/* Scrollbar Styling */
+.daily-modal-card::-webkit-scrollbar {
+  width: 6px;
+}
+
+.daily-modal-card::-webkit-scrollbar-track {
+  background: rgba(214, 48, 76, 0.05);
+  border-radius: 10px;
+}
+
+.daily-modal-card::-webkit-scrollbar-thumb {
+  background: rgba(214, 48, 76, 0.2);
+  border-radius: 10px;
+}
+
+.daily-modal-card::-webkit-scrollbar-thumb:hover {
+  background: rgba(214, 48, 76, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .chart-section {
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 1rem;
+    gap: 1.5rem;
+  }
+
+  .stats {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .daily-modal-card header {
+    padding: 1rem 1rem;
+  }
+
+  .daily-modal-card header h2 {
+    font-size: 1.25rem;
+  }
+
+  .stats p {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.8rem;
+  }
+
+  .habit-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .reward-banner {
+    font-size: 1rem;
+    padding: 1rem 1.25rem;
+  }
+
+  .level-up {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.8rem;
+  }
+}
+
+.habit-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.habit-controls .status {
+  padding: 0.3rem 0.7rem;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.habit-controls .status.active {
+  font-weight: 600;
+  background-color: #f0f0f0;
+  border-color: #888;
+}
